@@ -68,7 +68,7 @@ Nous concevons, finançons et faisons évoluer notre propre gamme, avec les mêm
 | **Mobile et bureau** | Kotlin Multiplatform · Compose Multiplatform · .NET MAUI · Android · iOS · Tauri |
 | **Back-end** | C# / ASP.NET Core · Kotlin / Ktor · PHP / Laravel · Python / Django, FastAPI · Node.js |
 | **Données** | PostgreSQL · MySQL · SQL Server · MongoDB · Neo4j · Redis · RabbitMQ |
-| **IA** | Claude · Azure OpenAI · OpenAI · Gemini · ML.NET · PyTorch |
+| **IA** | Azure OpenAI · OpenAI · Gemini · ML.NET · PyTorch |
 | **Cloud et DevOps** | Microsoft Azure · AWS · Vercel · Docker · GitLab CI/CD |
 | **Jeux et 3D** | Unity · Blender |
 
